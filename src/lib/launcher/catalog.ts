@@ -116,14 +116,14 @@ export const CONTINUE: ShowCard[] = [
     id: "harbor",
     title: { uk: "Тиха гавань", ru: "Тихая гавань", en: "Quiet Harbor" },
     meta: { uk: "Серія 3 · 42 хв", ru: "Серия 3 · 42 мин", en: "Episode 3 · 42 min" },
-    image: "/media/poster-harbor.jpg",
+    image: "/media/poster-harbor.svg",
     progress: 0.62,
   },
   {
     id: "shift",
     title: { uk: "Нічна зміна", ru: "Ночная смена", en: "Night Shift" },
     meta: { uk: "Серія 1 · 18 хв", ru: "Серия 1 · 18 мин", en: "Episode 1 · 18 min" },
-    image: "/media/poster-shift.jpg",
+    image: "/media/poster-shift.svg",
     progress: 0.28,
   },
 ];
@@ -133,23 +133,23 @@ export const PICKS: ShowCard[] = [
     id: "wind",
     title: { uk: "Солоний вітер", ru: "Солёный ветер", en: "Salt Wind" },
     meta: { uk: "Фільм", ru: "Фильм", en: "Film" },
-    image: "/media/poster-wind.jpg",
+    image: "/media/poster-wind.svg",
     progress: 0,
   },
   {
     id: "screen",
     title: { uk: "Теплий екран", ru: "Тёплый экран", en: "Warm Screen" },
     meta: { uk: "Короткий метр", ru: "Короткий метр", en: "Short" },
-    image: "/media/poster-screen.jpg",
+    image: "/media/poster-screen.svg",
     progress: 0,
   },
   ...CONTINUE,
 ];
 
 export const WALLPAPERS = {
-  ribbons: "/media/wall-ribbons.jpg",
-  port: "/media/wall-port.jpg",
-  bench: "/media/wall-bench.jpg",
+  ribbons: "/media/wall-ribbons.svg",
+  port: "/media/wall-port.svg",
+  bench: "/media/wall-bench.svg",
 } as const;
 
 export function appById(id: string) {
