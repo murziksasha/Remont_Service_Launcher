@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#07101c"/>
+      <stop offset="1" stop-color="#02060c"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#room)"/>
+  <rect x="70" y="80" width="28" height="620" fill="#0c1828"/>
+  <rect x="0" y="80" width="90" height="620" fill="#061018"/>
+  <path d="M0 760 L1600 700 L1600 900 L0 900 Z" fill="#050a12"/>
+  <path d="M180 620 L520 600 L560 680 L140 710 Z" fill="#081018"/>
+  <path d="M430 560 L620 545 L700 640 L480 670 Z" fill="#0a1420"/>
+  <path d="M760 540 L1480 500 L1560 680 L820 720 Z" fill="#071018"/>
+  <path d="M90 470 C 320 390, 520 560, 800 500 S 1280 390, 1540 460" fill="none" stroke="#1a6b8a" stroke-width="34" opacity=".35" filter="url(#glow)"/>
+  <path d="M90 490 C 340 410, 540 580, 820 510 S 1300 400, 1540 480" fill="none" stroke="#7ad7f0" stroke-width="8"/>
+  <path d="M90 508 C 360 440, 560 590, 840 530 S 1320 430, 1540 500" fill="none" stroke="#d7f6ff" stroke-width="2" opacity=".8"/>
+</svg>
