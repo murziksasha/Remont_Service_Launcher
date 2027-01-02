@@ -18,9 +18,17 @@
     "check:auth": "node scripts/check-auth-invariant.mjs",
     "test": "node --test 'scripts/**/*.test.mjs' && node --experimental-strip-types --test src/lib/app-data/app-data.test.ts src/lib/app-data/readiness-schedule.test.ts src/lib/auth/gate-identity.test.ts src/lib/auth/sign-in-gate.test.ts src/lib/preview-path-prefix.test.ts",
     "lint": "eslint .",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "android:setup": "powershell -ExecutionPolicy Bypass -File scripts/setup-android-env.ps1",
+    "cap:sync": "npm run build && node scripts/cap-prepare.mjs && npx cap sync android",
+    "cap:open": "npx cap open android",
+    "apk:wrapper": "cd android && gradle wrapper",
+    "apk:debug": "npm run cap:sync && cd android && gradlew.bat assembleDebug",
+    "apk:release": "npm run cap:sync && cd android && gradlew.bat assembleRelease",
+    "build:apk": "npm run cap:sync && cd android && (if not exist gradlew.bat gradle wrapper) && gradlew.bat assembleDebug"
   },
   "dependencies": {
+    "@capacitor/core": "^9.2.1",
     "@electric-sql/pglite": "^0.5.4",
     "@hookform/resolvers": "^5.7.0",
     "@radix-ui/react-accordion": "^1.2.12",
@@ -79,6 +87,8 @@
     "zustand": "^5.0.0"
   },
   "devDependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/cli": "^8.7.2",
     "@eslint/js": "^9.20.0",
     "@types/node": "^22.16.5",
     "@types/pg": "^8.11.10",

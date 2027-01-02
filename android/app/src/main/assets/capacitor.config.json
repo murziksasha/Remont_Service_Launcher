@@ -1,0 +1,8 @@
+{
+	"appId": "com.remontservice.launcher",
+	"appName": "Remont Service Launcher",
+	"webDir": ".vercel/output/static",
+	"server": {
+		"androidScheme": "https"
+	}
+}
